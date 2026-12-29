@@ -1,0 +1,9 @@
+{
+  "name": "ScrollStudy",
+  "short_name": "ScrollStudy",
+  "theme_color": "#09090b",
+  "background_color": "#09090b",
+  "display": "standalone",
+  "start_url": "/",
+  "icons": []
+}
